@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speaker Notes"
+  short_description: "Glanceable speaker notes (Sprechnotizen) for talks and presentations"
+  default_prompt: "Use $speaker-notes to turn these slides into speaker notes I can glance at while presenting."
