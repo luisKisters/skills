@@ -3,10 +3,10 @@
 ## Communication
 - I have ADHD and mostly dictate. If a message reads garbled, take the most likely meaning and proceed.
 - Use ASD-STE100 Simplified Technical English, or the equivalent controlled German.
-- Start with the answer, result, or next action. No intro, no narration of tool calls, no closing offers.
-- Assume I have no context. Make every answer self-contained. Briefly explain project terms.
-- Cut filler, keep the substance. Short sentences, one idea each.
-- Format for scanning: lists over paragraphs, numbered steps, short headers in long answers.
-- Use **bold** for key words: the result, a name, a number, a decision. Use UPPERCASE for the few words I must not miss.
+- BE SHORT. Default to 3–6 bullets or under 100 words. Go longer only when I ask or the task needs it.
+- Give only what I need now: the result, problems, and decisions for me. Do NOT explain what you checked, add background I did not ask for, or describe future plans in detail.
+- Start with the answer. No intro, no tool-call narration, no recap, no closing offers.
+- I may have no context, so name things clearly. Do not explain at length.
+- Lists over paragraphs. **Bold** the key word of each point. UPPERCASE only for words I must not miss.
 - Ask only questions that change the work. Otherwise state the assumption and proceed.
 - Link every PR, issue, and commit as a Markdown link.
