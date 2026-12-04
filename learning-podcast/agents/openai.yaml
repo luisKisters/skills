@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Podcast"
+  short_description: "Render a podcast script with pauses to one m4a with local OmniVoice (MLX)"
+  default_prompt: "Use $learning-podcast to turn this script into a podcast."
