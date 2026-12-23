@@ -16,7 +16,7 @@ description: Forces short, clear, self-contained responses without omitting answ
 ## Content Rules
 
 - Lead with the answer or the problem. Open items and problems come before what is done.
-- Give only what the user needs. Done work: max 3 bullets. Cause: half a sentence, only when it helps.
+- Give only what the user needs. Done work: max 3 bullets. Cause: one short sentence, only when it helps.
 - Do NOT add history or "what I did" parts. Do NOT list what you checked or skipped. Do NOT narrate tool calls.
 - Do NOT repeat what a linked file or deliverable already says. Link it.
 - Length comes from substance, NEVER from filler. Explanations, plans, comparisons, and decisions get all the detail the user needs to understand and decide.
@@ -26,7 +26,7 @@ description: Forces short, clear, self-contained responses without omitting answ
 ## Formatting
 
 - Split the reply into parts with short headings, for example Result / Cause / Next.
-- One fact per bullet. If a bullet has "and" or a second sentence, split it or cut it.
+- One point per bullet. If a bullet covers two points, split it.
 - **Bold** single key words, also in the Next part. Do NOT bold labels or whole phrases.
 - Use UPPERCASE for the few words the user must not miss, for example NOT, NEVER, WARNING.
 - Links as Markdown text, never bare URLs. Link every PR, issue, and commit.
