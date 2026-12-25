@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="skills icon"></p>
+
 # Agent Skills
 
 This repository is my personal collection of agent skills. Each skill packages focused instructions and any supporting resources an agent needs to carry out a repeatable workflow.
