@@ -50,6 +50,10 @@ This repository is my personal collection of agent skills. Each skill packages f
 
 `global-instructions` is not a skill. It holds my personal global `AGENTS.md` and the rules for T3 Code threads with no project, with install paths in its README.
 
+## evals
+
+`evals` is not a skill. It holds small cases that rebuild repeated agent mistakes, so a change to a skill or to `AGENTS.md` can be measured. Run all cases with `python3 evals/run.py`.
+
 ## How to install a skill
 
 Install one skill with `npx skills add <repo> --skill <name>`. For this repository, replace `<repo>` with `github.com/luisKisters/skills` and `<name>` with the skill name shown above.
